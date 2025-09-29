@@ -1,0 +1,6 @@
+@Kreiranje_pocetnog_projekta_HostAddress = http://localhost:5215
+
+GET {{Kreiranje_pocetnog_projekta_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
